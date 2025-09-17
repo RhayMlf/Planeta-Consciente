@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planeta Consciente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-banner">
+        <div class="banner-content">
+            <h1>Planeta Consciente</h1>
+        </div>
+    </header>
+
+    <section class="about">
+        <p>Seja bem-vindo ao Planeta Consciente! Este é um espaço criado pelo nosso grupo para conscientizar e incentivar atitudes em prol do meio ambiente. Aqui você encontrará informações confiáveis, dicas práticas, notícias atualizadas, projetos inspiradores e orientações de como agir contra crimes ambientais. Nosso objetivo é mostrar que pequenas ações podem gerar grandes mudanças. Junte-se a nós e faça parte dessa transformação sustentável!</p>
+    </section>
+
+    <section class="tips-section">
+        <h2>Dicas Sustentáveis</h2>
+        <div class="content-container">
+            <div class="card">
+                <img src="fotos/dica1.jpg" alt="Dica 1">
+                <h3>Reduza seu Lixo</h3>
+                <p>Use sacolas reutilizáveis, evite produtos com embalagens excessivas e prefira embalagens de vidro ou plástico reutilizável ao invés de descartáveis.</p>
+            </div>
+            <div class="card">
+                <img src="fotos/dica2.jpg" alt="Dica 2">
+                <h3>Economize Água</h3>
+                <p>Feche a torneira ao escovar os dentes, conserte vazamentos e utilize a água da chuva para regar plantas.</p>
+            </div>
+            <div class="card">
+                <img src="fotos/dica3.jpg" alt="Dica 3">
+                <h3>Economize Energia</h3>
+                <p>Apague as luzes ao sair de um cômodo, use lâmpadas de LED e desligue aparelhos eletrônicos da tomada quando não estiverem em uso.</p>
+            </div>
+            <div class="card">
+                <img src="fotos/dica4.jpg" alt="Dica 4">
+                <h3>Faça Compostagem</h3>
+                <p>Transforme seus resíduos orgânicos em adubo rico para suas plantas e ajude a reduzir a quantidade de lixo em aterros sanitários.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <h2>Notícias Ambientais Recentes</h2>
+        <div class="content-container">
+            <div class="news-card">
+                <p>Aumento do Desmatamento na Amazônia Legal (Janeiro 2025)
+Segundo o Instituto do Homem e Meio Ambiente da Amazônia (Imazon), o desmatamento na Amazônia Legal aumentou 68% em janeiro de 2025 em comparação ao mesmo período de 2024, atingindo 133 km² de floresta destruída, o equivalente a mais de 400 campos de futebol por dia. (imazon.org.br)
+</p>
+            </div>
+            <div class="news-card">
+                <p>Sequias e Desmatamento Agravam Crise Climática
+O jornal El País alerta que a Amazônia enfrenta sequias intensas e redução das chuvas devido à desflorestação massiva, podendo chegar a um ponto crítico em que deixaria de ser um sumidouro de carbono para se tornar uma fonte de emissões. (elpais.com)
+
+</p>
+            </div>
+            <div class="news-card">
+                <p>Queda de 65,8% nas Áreas Queimadas
+O Ministério do Meio Ambiente e Mudança do Clima divulgou que o Brasil registrou redução de 65,8% nas áreas queimadas de janeiro a junho de 2025 em comparação ao mesmo período de 2024, resultado de ações de fiscalização e prevenção. (gov.br)
+</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <h2>Projetos Ambientais em Destaque</h2>
+        <ul class="project-list">
+            <li class="project-item" data-title="Projeto 1: Reflorestamento na Mata Atlântica" data-content="COP30 em Belém – Soluções Climáticas
+O Brasil sediará a COP30 em Belém, reunindo líderes mundiais para discutir soluções contra as mudanças climáticas e promover ações concretas de preservação ambiental. (ecossis.com)
+">
+                1. COP30 em Belém – Soluções Climáticas
+
+            </li>
+            <li class="project-item" data-title="Projeto 2: Limpeza dos Rios Urbanos" data-content="O Fundo Global apoia microfinanças voltadas para soluções ambientais, permitindo que pequenos empreendedores e comunidades implementem ações de conservação e adaptação climática. (agenciagov.ebc.com.br)
+
+">
+                2. Fundo Global para Microfinanças Climáticas
+            </li>
+            <li class="project-item" data-title="Projeto 3: Criação de Hortas Comunitárias" data-content="Hortas comunitárias, mutirões de limpeza e reuso de água
+Pequenas iniciativas locais são essenciais para a preservação ambiental, envolvendo escolas, bairros e comunidades.
+
+">
+                3. Criação de Hortas Comunitárias
+            </li>
+            <li class="project-item" data-title="Projeto 4: Reciclagem de Eletrônicos" data-content="Homenageia empresas e organizações com ações positivas, envolvendo 282 projetos, recursos de R$ 38,8 bilhões, redução de 265 milhões de toneladas de CO₂e e preservação de 10,1 milhões de hectares. (premioconscienciaambiental.com)
+
+">
+                4. Prêmio Consciência Ambiental 2025
+            </li>
+        </ul>
+    </section>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 id="modal-title"></h3>
+            <p id="modal-content"></p>
+        </div>
+    </div>
+
+    <section class="denounce-section">
+        <h2>Como Denunciar Crimes Ambientais</h2>
+        <div class="denounce-content">
+            <div class="text-content">
+                <p>Se você presenciar uma situação que possa ser um crime ambiental, como desmatamento ilegal, poluição de rios ou maus-tratos a animais silvestres, é seu dever denunciar. Para isso, procure as autoridades competentes da sua região ou utilize os canais de comunicação oficiais dos órgãos ambientais.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="numbers-section">
+        <h2>Números da Fiscalização Ambiental</h2>
+        <div class="numbers-content">  
+            <div class="text-content">
+                <p>Para emergências ou denúncias, entre em contato com os seguintes órgãos:</p>
+                <ul>
+                    <li><strong>IBAMA:</strong> 0800-618080</li>
+                    <li><strong>Polícia Militar Ambiental:</strong> 190 </li>
+                    <li><strong>Ouvidoria MMA:</strong> https://www.gov.br/mma/pt-br/canais_atendimento/ouvidoria </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Planeta Consciente. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
